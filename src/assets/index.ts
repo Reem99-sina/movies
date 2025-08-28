@@ -1,0 +1,1 @@
+export { default as MandatoryIcon } from "./mandatory.svg?react";
