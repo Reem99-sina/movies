@@ -33,7 +33,7 @@ export function LandingPage() {
     <div className=" w-screen h-screen relative ">
       <div className="  h-full flex items-center justify-center flex-col gap-4">
         <h3 className="text-4xl">Movie Search</h3>
-        <div className="relative min-w-[700px]">
+        <div className="relative min-w-[250px] md:min-w-[700px]">
           <TextInput
             className=""
             leftIcon={<Search className="text-black" />}
