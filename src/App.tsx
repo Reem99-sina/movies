@@ -8,7 +8,7 @@ import { NotFound } from "./page/not-found";
 function App() {
   return (
     <>
-      <div className="bg-[url('/background.jpg')] bg-no-repeat w-screen h-screen relative ">
+      <div className="bg-[url('/background.jpg')] bg-no-repeat w-screen h-screen relative overflow-x-hidden">
         <div className=" bg-[#000000a6] h-full flex items-center justify-center flex-col gap-4">
           <Routes>
             <Route path="/" element={<MainHeader />}>
